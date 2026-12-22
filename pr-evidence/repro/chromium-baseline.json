@@ -1,0 +1,144 @@
+{
+  "browserName": "chromium",
+  "version": "161.0.8219.4",
+  "before": {
+    "y": 3292,
+    "fs": false,
+    "url": "http://127.0.0.1:19010/profile/iskamag.com",
+    "media": [
+      {
+        "time": 0.021675,
+        "ready": 4
+      }
+    ],
+    "rows": 31
+  },
+  "entry": {
+    "y": 0,
+    "fs": false,
+    "url": "http://127.0.0.1:19010/profile/iskamag.com",
+    "media": [],
+    "rows": 31
+  },
+  "after": {
+    "y": 0,
+    "fs": false,
+    "url": "http://127.0.0.1:19010/profile/iskamag.com",
+    "media": [],
+    "rows": 31
+  },
+  "originalPlayerStayedAttached": false,
+  "trace": [
+    {
+      "event": "request",
+      "t": 10399,
+      "y": 3292,
+      "fs": false,
+      "row": true,
+      "quote": true,
+      "holder": true,
+      "top": 423
+    },
+    {
+      "event": "fulfilled",
+      "t": 10408,
+      "y": 0,
+      "fs": true,
+      "row": true,
+      "quote": true,
+      "holder": true
+    },
+    {
+      "event": "early-observer-test",
+      "t": 10423,
+      "y": 0,
+      "fs": true,
+      "row": true,
+      "quote": true,
+      "holder": true,
+      "top": 3715
+    },
+    {
+      "event": "scroll",
+      "t": 10429,
+      "y": 0,
+      "fs": true,
+      "row": true,
+      "quote": true,
+      "holder": true
+    },
+    {
+      "event": "fullscreenchange",
+      "t": 10429,
+      "y": 0,
+      "fs": true,
+      "row": true,
+      "quote": true,
+      "holder": true
+    },
+    {
+      "event": "detach",
+      "t": 10439,
+      "y": 0,
+      "fs": false,
+      "row": true,
+      "quote": true,
+      "holder": false
+    },
+    {
+      "event": "fullscreenchange",
+      "t": 10458,
+      "y": 0,
+      "fs": false,
+      "row": true,
+      "quote": true,
+      "holder": false
+    },
+    {
+      "event": "io",
+      "t": 10463,
+      "y": 0,
+      "fs": false,
+      "row": true,
+      "quote": true,
+      "holder": false,
+      "margin": null,
+      "intersect": false,
+      "top": 3715
+    },
+    {
+      "event": "io",
+      "t": 10463,
+      "y": 0,
+      "fs": false,
+      "row": true,
+      "quote": true,
+      "holder": false,
+      "margin": "0px 0px -200px 0px",
+      "intersect": false,
+      "top": 3456
+    },
+    {
+      "event": "io",
+      "t": 10464,
+      "y": 0,
+      "fs": false,
+      "row": true,
+      "quote": true,
+      "holder": false,
+      "margin": "50% 0px",
+      "intersect": false,
+      "top": 3715
+    },
+    {
+      "event": "detach",
+      "t": 10469,
+      "y": 0,
+      "fs": false,
+      "row": true,
+      "quote": true,
+      "holder": false
+    }
+  ],
+  "errors": []
+}
